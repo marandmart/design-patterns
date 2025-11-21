@@ -1,0 +1,15 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",             /* Modern JS output */
+    "module": "NodeNext",           /* Native ESM modules */
+    "moduleResolution": "NodeNext", /* Strict Node.js resolution */
+    "rootDir": "./src",             /* Source files */
+    "outDir": "./dist",             /* Build output */
+    "strict": true,                 /* Enable all strict type-checking options */
+    "esModuleInterop": true,        /* Allow default imports from CommonJS modules */
+    "forceConsistentCasingInFileNames": true,
+    "skipLibCheck": true
+  },
+  "include": ["src/**/*"],
+  "exclude": ["node_modules"]
+}
